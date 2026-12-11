@@ -6,7 +6,7 @@ import sys
 BASE_DIR = Path(__file__).resolve().parent
 REPORT_PATH = BASE_DIR / 'Отчёт.txt'
 STATE_PATH = BASE_DIR / 'previous_size.json'
-LIMIT_BYTES = 100 * 1024 * 1024
+LIMIT_BYTES = 10 * 1024 * 1024
 
 
 def format_size(size):
