@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+/Входящие/
+/Входящие_temp/
+/Отчёт.txt
+/previous_size.json
+/previous_size.tmp
+/.venv/
